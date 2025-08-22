@@ -200,7 +200,7 @@ const questData = {
   description: "Master React fundamentals",
   virtua_id: "virtua-id",
   priority: 3,
-  due_date: "2024-12-31"
+  due_date: "2026-12-31"
 };
 ```
 
